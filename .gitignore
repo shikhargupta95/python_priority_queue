@@ -1,0 +1,9 @@
+.idea
+*/.pytest_cache/*
+*/target/*
+*.pyc
+*.pytest_cache
+**/*.pyc
+**/*.zip
+*.egg-info
+dist
